@@ -7,4 +7,7 @@ ApplicationContext作为BeanFactory的子接口，与BeanFactory之间也是通�
 
 区分：
 BeanFactory，1.懒加载（也就是要用的时才加载Bean）2.使用语法显示的提供资源对象 3.不支持国际化（国际化意思就是支持多国语言）4.不支持基于依赖的注解
+
+***
+
 ApplicationContext 1.使用即时加载（也就是应用一启动就加载所有的Bean）2.它自己创建和管理资源对象 3.支持国际化 4.支持基于依赖的注解
